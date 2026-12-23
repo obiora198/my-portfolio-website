@@ -1,7 +1,7 @@
 'use client'
 
 import { motion } from 'framer-motion'
-import { ArrowRight, Github, Linkedin, Mail, Download } from 'lucide-react'
+import { ArrowRight, Github, Linkedin, Mail } from 'lucide-react'
 import Image from 'next/image'
 import { usePathname } from 'next/navigation'
 import { useTheme } from '../ThemeContext'
@@ -117,18 +117,6 @@ export function HeroSection() {
               >
                 View My Work
                 <ArrowRight className="w-5 h-5" />
-              </a>
-              <a
-                href="/Emmanuel-Obiora-Resume.pdf"
-                download="Emmanuel-Obiora-Resume.pdf"
-                className={`inline-flex items-center gap-2 px-6 py-3 border-2 rounded-xl font-medium transition-all duration-200 ${
-                  isDarkMode
-                    ? 'bg-[#121212] border-neutral-800 text-white hover:border-neutral-700 hover:bg-[#1a1a1a]'
-                    : 'bg-white border-gray-300 text-gray-700 hover:border-gray-400'
-                }`}
-              >
-                <Download className="w-5 h-5" />
-                Download CV
               </a>
             </motion.div>
 
